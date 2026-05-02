@@ -1,0 +1,15 @@
+{
+  "name": "tanstack-bug",
+  "private": true,
+  "packageManager": "pnpm@10.33.2",
+  "scripts": {
+    "repro": "oxlint --type-aware -D no-unsafe-assignment repro.ts"
+  },
+  "dependencies": {
+    "@tanstack/start-server-core": "1.167.26"
+  },
+  "devDependencies": {
+    "oxlint": "1.62.0",
+    "oxlint-tsgolint": "0.22.1"
+  }
+}
